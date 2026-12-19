@@ -16,7 +16,7 @@
 # The external images are pinned by digest, each named in a single FROM line, and Dependabot
 # keeps their tags and digests current. The syntax line at the top is not pinned: it follows
 # docker/dockerfile:1, the stable channel of the BuildKit frontend.
-FROM ghcr.io/astral-sh/uv:0.13.6@sha256:af22a52f5eafef3d78e551599d405c02df61919d18028f0cea8eda93bc9986d0 AS uv
+FROM ghcr.io/astral-sh/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f AS uv
 # Every stage builds on this image: the virtual environment built in one stage is copied to
 # another and must find its interpreter at the same path.
 FROM python:3.12-slim-trixie@sha256:aa943ce411423c7582288f18707ff66eddcbaeb510502d747a72aeb34f30d159 AS base
